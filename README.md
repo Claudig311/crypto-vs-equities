@@ -2,8 +2,7 @@
 
 Risk and correlation analysis of Bitcoin and Ethereum versus equity indices and gold (2018–2026), with a focus on market sell-offs. Built in Python (pandas, matplotlib).
 
-> **Status:** Data preparation, returns, volatility, correlation and drawdowns are complete. Crisis analysis and findings are next.
-
+> **Status:** All analysis is complete. Final charts, findings and recommendation are next.
 ## The client question
 
 *Tramuntana Wealth* (fictional) is a Barcelona-based wealth manager. More and more clients ask to add crypto to their portfolios, and the investment committee wants an evidence-based answer to three questions:
@@ -40,8 +39,8 @@ Risk and correlation analysis of Bitcoin and Ethereum versus equity indices and 
 - [x] Annualised and rolling volatility
 - [x] Correlation with the S&P 500 (full period, rolling, by year)
 - [x] Drawdowns
-- [ ] Crisis analysis: COVID-19, 2022 rate hikes, FTX, SVB, 2025 tariffs
-- [ ] Robustness check: worst 10% of S&P 500 days
+- [x] Crisis analysis: COVID-19, 2022 rate hikes, FTX, SVB, 2025 tariffs
+- [x] Robustness check: worst 10% of S&P 500 days
 - [ ] Findings and recommendation for the client
 
 ## Repository structure
